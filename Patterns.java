@@ -53,7 +53,59 @@ public class Patterns {
             System.out.println();
         }
     }
-    
+    void patterns14(int n) {
+        for(int i=0;i<n;i++) {
+            for(char ch = 'A';ch<='A' +i;ch++) {
+                System.out.print(ch );
+            }
+            System.out.println();
+        }
+    }
+    void patterns15(int n) {
+        for(int i=0;i<n;i++) {
+            for(char ch = 'A';ch<='A'+ n-i-1;ch++) {
+                System.out.print(ch );
+            }
+            System.out.println();
+        }
+    }
+    void patterns16(int n) {
+        for(int i=0;i<n;i++) {
+            char ch = (char) ('A' + i);
+            for(int j=0;j<=i;j++) {
+                System.out.print(ch );
+            }
+            System.out.println();
+        }
+    }
+    void patterns17(int n) {
+        for(int i=0;i<n;i++) {
+            for(int j=0;j<=n-i-1;j++) {
+                System.out.print(" ");
+            }
+
+            char ch = 'A';
+            int breakpoint = (2*i+1)/2;
+            for(int j=1;j<=2*i+1;j++) {
+                System.out.print(ch );
+                if(j <= breakpoint) ch++;
+                else ch--;
+            }
+
+            for(int j=0;j<n-i-1;j++) {
+                System.out.print(" ");
+            }
+            System.out.println();
+        }
+    }
+    void patterns18(int n) {
+        for(int i=0;i<n;i++) {
+            for(char ch = (char)('E'-i);ch<='E';ch++) {
+                System.out.print(ch );
+            }
+            System.out.println();
+        }
+    }
     public static void main(String[] args) {
         int t;
         Scanner sc = new Scanner(System.in);
@@ -61,7 +113,7 @@ public class Patterns {
         Patterns p = new Patterns();
         for(int i=0;i<t;i++) {
             int n= sc.nextInt();
-            p.patterns13(n);
+            p.patterns18(n);
         }
 
        /* for(int i = 0; i< 4;i++) {        ****
